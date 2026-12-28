@@ -2,6 +2,8 @@
 Collection of graphs with **non-overlapping** communities and ground truth partition.
 All graphs are transformed into GML format, labels are kept in "gt" attribute.
 
+Two exceptions: the graphs in the `konect` folders are imported from [KONECT](http://konect.cc) and have no ground truth, and 527 of 3327 nodes of citeseer have no label.
+
 The biggest connected component of every graph is kept in [/gml_connected_subgraphs](/gml_connected_subgraphs) folder.
 
 | | family | name | n_nodes | n_edges | n_classes |
