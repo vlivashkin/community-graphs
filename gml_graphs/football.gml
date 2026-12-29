@@ -174,7 +174,7 @@ graph
   [
     id 28
     label "BoiseState"
-    gt 11
+    gt 10
   ]
   node
   [
@@ -354,13 +354,13 @@ graph
   [
     id 58
     label "LouisianaTech"
-    gt 11
+    gt 5
   ]
   node
   [
     id 59
     label "LouisianaMonroe"
-    gt 10
+    gt 5
   ]
   node
   [
@@ -384,7 +384,7 @@ graph
   [
     id 63
     label "MiddleTennesseeState"
-    gt 10
+    gt 5
   ]
   node
   [
@@ -546,7 +546,7 @@ graph
   [
     id 90
     label "UtahState"
-    gt 5
+    gt 10
   ]
   node
   [
@@ -588,7 +588,7 @@ graph
   [
     id 97
     label "LouisianaLafayette"
-    gt 10
+    gt 5
   ]
   node
   [
@@ -666,7 +666,7 @@ graph
   [
     id 110
     label "TexasChristian"
-    gt 4
+    gt 11
   ]
   node
   [
