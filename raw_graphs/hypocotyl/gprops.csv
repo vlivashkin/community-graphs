@@ -1,0 +1,15 @@
+# prop_name, value
+name,plant_hypocotyl (ara_monopteros_2)
+description,"Networks of the physical contacts between the cells of whole plant hypocotyls (the embryonic stem of seedlings), from Jackson et al. Hypocotyls were imaged with confocal microscopy and segmented into cells in 3D with the MorphoGraphX software, and each cell was annotated with its cell type. Nodes are cells, and an undirected edge connects two cells that are physically adjacent, i.e. share a cell wall, weighted by the area of the shared wall. To account for imaging artifacts, edges between cells sharing less than 2 µm² of wall were removed, except between cells of the vasculature.
+
+There are three biological replicates (`_1`, `_2`, `_3`) for each of eight samples: the *Arabidopsis thaliana* wild-type ecotypes Columbia (`ara_col`), Landsberg *erecta* (`ara_ler`) and Cape Verde Islands (`ara_cvi`); the *Arabidopsis* mutants *monopteros* (`ara_monopteros`), *cdka1;1* (`ara_cdka1`) and *laterne* (`ara_laterne`); and the species poppy (*Papaver rhoeas*, `poppy`) and foxglove (*Digitalis purpurea*, `foxglove`).
+
+The networks have the following properties:
+
+- `label`: the identifier of the cell in the segmented image.
+- `cell_type`: the cell type: \"trichoblast\", \"atrichoblast\" (the two epidermal cell types), \"outer cortex\", \"inner cortex 2nd layer\", \"inner cortex 3rd layer\" (foxglove only), \"endodermis\", \"vasculature\", or \"buffer region\" (labeled \"Buffer region cell\" in the source, without further documentation). In `poppy_3`, the source data give conflicting types for 1,078 cells (the type of a cell is listed separately in each of its edges); the most frequently listed type is used.
+- `shared_wall_area` (edges): the area of the cell wall shared by the two cells, as computed by MorphoGraphX (in µm²)."
+citation,"['M. D. B. Jackson, H. Xu, S. Duran-Nebreda, P. Stamm, G. W. Bassel, \"Topological analysis of multicellular complexity in the plant hypocotyl.\" eLife 6, e26023 (2017), https://doi.org/10.7554/eLife.26023']"
+url,https://elifesciences.org/articles/26023
+upstream_license,"Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/"
+tags,"['Biological', 'Spatial', 'Weighted', 'Metadata']"
