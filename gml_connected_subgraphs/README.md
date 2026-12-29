@@ -44,3 +44,9 @@
 39 |  | polbooks | 105 | 441 | 3
 40 | sp_school | sp_school_day_1 | 236 | 5899 | 11
 41 | sp_school | sp_school_day_2 | 238 | 5539 | 11
+42 |  | adjnoun | 112 | 425 | 2
+43 |  | punta_banda | 214 | 4927 | 2
+44 |  | itc99_b04 | 737 | 1341 | 7
+45 |  | hypocotyl | 260 | 1354 | 4
+46 |  | wiki_science | 601 | 5284 | 4
+47 |  | sp_office_2015 | 217 | 4274 | 12

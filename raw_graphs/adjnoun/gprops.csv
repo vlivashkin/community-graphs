@@ -1,0 +1,11 @@
+# prop_name, value
+name,adjnoun
+description,"A network of adjacencies between common adjectives and nouns in the novel \"David Copperfield\" by Charles Dickens, compiled by M. E. J. Newman. Nodes are the 112 most commonly occurring adjectives and nouns in the book, and an undirected edge connects two words if they occur in adjacent positions anywhere in the text. Since in English adjectives typically precede nouns, the network is approximately bipartite, and it has been used as a test case for community detection and for detecting disassortative structure.
+
+The network has the following properties:
+
+- (Node) `label`: the word.
+- (Node) `value`: the word class (0 for adjectives, 1 for nouns)."
+citation,"['M.E.J. Newman, \"Finding community structure in networks using the eigenvectors of matrices.\" Phys. Rev. E 74, 036104 (2006)., https://doi.org/10.1103/PhysRevE.74.036104']"
+url,http://www-personal.umich.edu/~mejn/netdata/adjnoun.zip
+tags,"['Informational', 'Language', 'Unweighted']"
